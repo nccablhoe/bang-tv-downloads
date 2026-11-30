@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "releaseAvailable": true,
   "packageName": "tv.bang.next",
-  "versionCode": 163,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.1/BANG-TV.apk",
-  "sha256": "9643bfc3f4005708f612572429dce83269f7b085c61b51355f1fd24b3d5ae9b4",
+  "versionCode": 166,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.2/BANG-TV.apk",
+  "sha256": "1e5bae37b81245dbbe31ffb8cb0df901f00e876ab061f2ff71c293c6e67509f8",
   "sizeBytes": 1542548,
   "minSdk": 26,
-  "releaseNotes": "Phone remote: choose any TV on your Wi-Fi. The remote now lists every TV running BANG TV, marks the one you used last, and has a Switch TV button; it no longer sticks to one TV.",
+  "releaseNotes": "Phone remote pairing: the TV now shows its 4-digit code on screen while a phone pairs. Holding an arrow on the TV remote now moves smoothly, one step at a time, like the phone remote.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0
 }
