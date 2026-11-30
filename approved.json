@@ -1,16 +1,16 @@
 {
-  "tag": "v1.0.3",
-  "versionName": "1.0.3",
-  "versionCode": 169,
-  "previousVersionCode": 166,
+  "tag": "v1.0.4",
+  "versionName": "1.0.4",
+  "versionCode": 171,
+  "previousVersionCode": 169,
   "packageName": "tv.bang.next",
-  "sourceCommit": "7b7fc5fb9f3a5263123c1082a1c7e90f368f1ba7",
+  "sourceCommit": "29890cbf3b5cfbb1e96d9129af96e8d3b35a166c",
   "sizeBytes": 1546644,
-  "sha256": "8452e9ab7b789d6c87fa6e9943f9ce06e03ceb505efdc9e7591723b257d04f3c",
+  "sha256": "49212b5ea4aff6ac1e390b8de30c45e58a1692b94504143ed96b07ff25bfc536",
   "minSdk": 26,
-  "releaseNotes": "BANG TV now updates itself: when a new version is out it offers Update now and installs it over the current app, keeping playlists and settings.",
+  "releaseNotes": "Pairing a phone remote: the TV now shows its code in its own pop-up box in the middle of the screen. Press Pair on the phone to show it.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0,
-  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.3 @ 6baf0c80aeafd09092ed9146ebb77e6ee073df1f",
-  "qualification": "CI run 169 (46342210086) on the source commit: build and unit tests green; emulator tv-smoke not run. Builder: 98 JVM tests passed; signed APK original certificate 947ff52d, non-debuggable, zipalign verified."
+  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.4 @ 0fbf88448938a42f5aadb53ee93404a42c75d3ac",
+  "qualification": "CI run 171 (46345514834) on the source commit: build and unit tests green; emulator tv-smoke not run. Builder: 98 JVM tests passed; signed APK original certificate 947ff52d, non-debuggable, zipalign verified. APK contains the new pop-up text."
 }
