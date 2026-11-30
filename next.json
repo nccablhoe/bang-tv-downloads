@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "releaseAvailable": true,
   "packageName": "tv.bang.next",
-  "versionCode": 169,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.3/BANG-TV.apk",
-  "sha256": "8452e9ab7b789d6c87fa6e9943f9ce06e03ceb505efdc9e7591723b257d04f3c",
+  "versionCode": 171,
+  "versionName": "1.0.4",
+  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.4/BANG-TV.apk",
+  "sha256": "49212b5ea4aff6ac1e390b8de30c45e58a1692b94504143ed96b07ff25bfc536",
   "sizeBytes": 1546644,
   "minSdk": 26,
-  "releaseNotes": "BANG TV now updates itself: when a new version is out it offers Update now and installs it over the current app, keeping playlists and settings.",
+  "releaseNotes": "Pairing a phone remote: the TV now shows its code in its own pop-up box in the middle of the screen. Press Pair on the phone to show it.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0
 }
