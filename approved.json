@@ -1,16 +1,16 @@
 {
-  "tag": "v1.0.2",
-  "versionName": "1.0.2",
-  "versionCode": 166,
-  "previousVersionCode": 163,
+  "tag": "v1.0.3",
+  "versionName": "1.0.3",
+  "versionCode": 169,
+  "previousVersionCode": 166,
   "packageName": "tv.bang.next",
-  "sourceCommit": "85396f397259403848809da230b79ca6d4c9eb49",
-  "sizeBytes": 1542548,
-  "sha256": "1e5bae37b81245dbbe31ffb8cb0df901f00e876ab061f2ff71c293c6e67509f8",
+  "sourceCommit": "7b7fc5fb9f3a5263123c1082a1c7e90f368f1ba7",
+  "sizeBytes": 1546644,
+  "sha256": "8452e9ab7b789d6c87fa6e9943f9ce06e03ceb505efdc9e7591723b257d04f3c",
   "minSdk": 26,
-  "releaseNotes": "Phone remote pairing: the TV now shows its 4-digit code on screen while a phone pairs. Holding an arrow on the TV remote now moves smoothly, one step at a time, like the phone remote.",
+  "releaseNotes": "BANG TV now updates itself: when a new version is out it offers Update now and installs it over the current app, keeping playlists and settings.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0,
-  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.2 @ 37a51246d97d2c3348dd3cb5e90cdff6306ccde4",
-  "qualification": "CI run 166 (46295053922) on the source commit: build green; emulator tv-smoke failed only on emulator networking (attempt 1: provider unreachable; attempt 2: the airplane-mode reconnect step), see PR #8. Builder: 98 JVM tests passed; signed APK original certificate 947ff52d, non-debuggable, zipalign verified."
+  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.3 @ 6baf0c80aeafd09092ed9146ebb77e6ee073df1f",
+  "qualification": "CI run 169 (46342210086) on the source commit: build and unit tests green; emulator tv-smoke not run. Builder: 98 JVM tests passed; signed APK original certificate 947ff52d, non-debuggable, zipalign verified."
 }
