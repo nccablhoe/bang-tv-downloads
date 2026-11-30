@@ -1,16 +1,16 @@
 {
-  "tag": "v1.0.4",
-  "versionName": "1.0.4",
-  "versionCode": 171,
-  "previousVersionCode": 169,
+  "tag": "v1.0.5",
+  "versionName": "1.0.5",
+  "versionCode": 173,
+  "previousVersionCode": 171,
   "packageName": "tv.bang.next",
-  "sourceCommit": "29890cbf3b5cfbb1e96d9129af96e8d3b35a166c",
+  "sourceCommit": "c59102911c926d3f1ee192c4c456ad460cee8b71",
   "sizeBytes": 1546644,
-  "sha256": "49212b5ea4aff6ac1e390b8de30c45e58a1692b94504143ed96b07ff25bfc536",
+  "sha256": "35e86eae072369c35af826a7784732a2163c23706f549034b1b9ba35eb59f7f3",
   "minSdk": 26,
-  "releaseNotes": "Pairing a phone remote: the TV now shows its code in its own pop-up box in the middle of the screen. Press Pair on the phone to show it.",
+  "releaseNotes": "The programme guide now loads for playlists added by their provider link. Long category, channel and programme names fit in the guide instead of being cut off.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0,
-  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.4 @ 0fbf88448938a42f5aadb53ee93404a42c75d3ac",
-  "qualification": "CI run 171 (46345514834) on the source commit: build and unit tests green; emulator tv-smoke not run. Builder: 98 JVM tests passed; signed APK original certificate 947ff52d, non-debuggable, zipalign verified. APK contains the new pop-up text."
+  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.5 @ c69bede4c0cc13b99c304e77bb4d88384b96d090",
+  "qualification": "CI run 173 (46353745910) on the source commit: build and unit tests green; emulator tv-smoke not run. Builder: 99 JVM tests passed; signed APK original certificate 947ff52d, non-debuggable, zipalign verified. classes.dex differs from 1.0.4 (new code present)."
 }
