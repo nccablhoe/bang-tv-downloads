@@ -1,16 +1,16 @@
 {
-  "tag": "v1.0.5",
-  "versionName": "1.0.5",
-  "versionCode": 173,
-  "previousVersionCode": 171,
+  "tag": "v1.0.6",
+  "versionName": "1.0.6",
+  "versionCode": 175,
+  "previousVersionCode": 173,
   "packageName": "tv.bang.next",
-  "sourceCommit": "c59102911c926d3f1ee192c4c456ad460cee8b71",
-  "sizeBytes": 1546644,
-  "sha256": "35e86eae072369c35af826a7784732a2163c23706f549034b1b9ba35eb59f7f3",
+  "sourceCommit": "020b43bec8e6a737ec4545189a6ab1ba5595023a",
+  "sizeBytes": 1550740,
+  "sha256": "77f7ea71bf06608a32676f789d2f8cd7aa5729deb8b4f504d7b82d6f67b98583",
   "minSdk": 26,
-  "releaseNotes": "The programme guide now loads for playlists added by their provider link. Long category, channel and programme names fit in the guide instead of being cut off.",
+  "releaseNotes": "Live channels pause far less. After a pause, the app now saves more video before playing on, so the next delay in the stream is absorbed instead of stopping the picture again.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0,
-  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.5 @ c69bede4c0cc13b99c304e77bb4d88384b96d090",
-  "qualification": "CI run 173 (46353745910) on the source commit: build and unit tests green; emulator tv-smoke not run. Builder: 99 JVM tests passed; signed APK original certificate 947ff52d, non-debuggable, zipalign verified. classes.dex differs from 1.0.4 (new code present)."
+  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.6 @ e9a3b2e616ee9cbea07a039ea15eecd504b8f4cb",
+  "qualification": "CI run 175 (47576132449) on the source commit: build and unit tests green; emulator tv-smoke not run. Builder: 104 JVM tests passed; signed APK original certificate 947ff52d, non-debuggable, zipalign verified. classes.dex differs from 1.0.5 (new code present)."
 }
