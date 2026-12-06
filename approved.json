@@ -1,16 +1,16 @@
 {
-  "tag": "v1.0.6",
-  "versionName": "1.0.6",
-  "versionCode": 175,
+  "tag": "v1.0.7",
+  "versionName": "1.0.7",
+  "versionCode": 177,
   "previousVersionCode": 173,
   "packageName": "tv.bang.next",
-  "sourceCommit": "020b43bec8e6a737ec4545189a6ab1ba5595023a",
+  "sourceCommit": "8b655244f602c716967705304247f4e8ff2c3f00",
   "sizeBytes": 1550740,
-  "sha256": "77f7ea71bf06608a32676f789d2f8cd7aa5729deb8b4f504d7b82d6f67b98583",
+  "sha256": "007d8b0b1695b8e1c18b5d74afe36a4207efa3bec2bf7d3933d938cfe6c4c633",
   "minSdk": 26,
-  "releaseNotes": "Live channels pause far less. After a pause, the app now saves more video before playing on, so the next delay in the stream is absorbed instead of stopping the picture again.",
+  "releaseNotes": "Live channels pause far less. After a pause, the app now saves more video before playing on, so the next delay in the stream is absorbed instead of stopping the picture again. Fixes 1.0.6, which did not open.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0,
-  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.6 @ e9a3b2e616ee9cbea07a039ea15eecd504b8f4cb",
-  "qualification": "CI run 175 (47576132449) on the source commit: build and unit tests green; emulator tv-smoke not run. Builder: 104 JVM tests passed; signed APK original certificate 947ff52d, non-debuggable, zipalign verified. classes.dex differs from 1.0.5 (new code present)."
+  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.7 @ e4de0d66e6470fb8d9bc5d40ebb7aa2a32602f83",
+  "qualification": "CI run 177 (47599010475) on the source commit: build and unit tests green; emulator tv-smoke 126 checks passed, none failed (app opens, live, MultiView, movies). Builder: 104 JVM tests passed; original certificate 947ff52d, non-debuggable, zipalign verified. Installed and opened on Ray's devices before publishing."
 }
