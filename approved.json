@@ -1,16 +1,16 @@
 {
-  "tag": "v1.0.8",
-  "versionName": "1.0.8",
-  "versionCode": 181,
-  "previousVersionCode": 177,
+  "tag": "v1.0.9",
+  "versionName": "1.0.9",
+  "versionCode": 184,
+  "previousVersionCode": 181,
   "packageName": "tv.bang.next",
-  "sourceCommit": "28d94736b175a62a0c4513187d3c97ca89482c4d",
-  "sizeBytes": 1550740,
-  "sha256": "3516ab5e2172383a60d7e45491780e69edafcbea9e67ee164ef5396b45511869",
+  "sourceCommit": "f5a043efd2d1667e7b98be4a31fb46566a52f513",
+  "sizeBytes": 1554836,
+  "sha256": "df45bf6f9383760f981dbe50f44b10ec78b00ff8ce4d9f5cbf1786027749ef9a",
   "minSdk": 26,
-  "releaseNotes": "A time and date box is back on screen while you watch. In Settings you can choose where it sits (any corner, or top or bottom center), its size, its time zone, or turn it off.",
+  "releaseNotes": "BANG TV now updates itself. New versions download in the background and install on their own (on Android 12 and newer, with no press; on older TVs, press Install once). You can turn this off in Settings, Automatic updates.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0,
-  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.8 @ 2e0392e04ccfb03ea4696eea08cbec08b3b81aad",
-  "qualification": "CI run 181 (48767413930) on the source commit: build and unit tests green; emulator tv-smoke passed every check except one audio-pause check, which also fails on the 1.0.7 code on the same day (run 48788258453), so it is the emulator. Builder: 111 JVM tests passed; original certificate 947ff52d, v2 signature, non-debuggable, zipalign verified."
+  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.9 @ 16411da293f3f99f8fa6733a729d91749e0e28b8",
+  "qualification": "CI run 184 (49007842494) on the source commit: build and unit tests green. Builder: 111 JVM tests passed; original certificate 947ff52d, v2/v3 signature, non-debuggable, zipalign verified."
 }
