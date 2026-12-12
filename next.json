@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "releaseAvailable": true,
   "packageName": "tv.bang.next",
-  "versionCode": 177,
-  "versionName": "1.0.7",
-  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.7/BANG-TV.apk",
-  "sha256": "007d8b0b1695b8e1c18b5d74afe36a4207efa3bec2bf7d3933d938cfe6c4c633",
+  "versionCode": 181,
+  "versionName": "1.0.8",
+  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.8/BANG-TV.apk",
+  "sha256": "3516ab5e2172383a60d7e45491780e69edafcbea9e67ee164ef5396b45511869",
   "sizeBytes": 1550740,
   "minSdk": 26,
-  "releaseNotes": "Live channels pause far less. After a pause, the app now saves more video before playing on, so the next delay in the stream is absorbed instead of stopping the picture again. Fixes 1.0.6, which did not open.",
+  "releaseNotes": "A time and date box is back on screen while you watch. In Settings you can choose where it sits (any corner, or top or bottom center), its size, its time zone, or turn it off.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0
 }
