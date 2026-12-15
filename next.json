@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "releaseAvailable": true,
   "packageName": "tv.bang.next",
-  "versionCode": 188,
-  "versionName": "1.0.11",
-  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.11/BANG-TV.apk",
-  "sha256": "8a8a668e149242299a2a3672103fc87c5cba3da53a462e0fa1b8e7b60e3a0d40",
+  "versionCode": 190,
+  "versionName": "1.0.12",
+  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.12/BANG-TV.apk",
+  "sha256": "2a18bef71aea5ce50f95961cfa3f4b1daebd66d7b789491c21815ccd3e959f9a",
   "sizeBytes": 1554836,
   "minSdk": 26,
-  "releaseNotes": "The clock in the top-right corner now sits a little lower, below where channels show their logo.",
+  "releaseNotes": "The clock is back at the top right, with no dark box behind it by default. Settings now let you choose its box opacity, and show time only, date only, or both.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0
 }
