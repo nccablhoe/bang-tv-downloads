@@ -1,16 +1,16 @@
 {
-  "tag": "v1.0.10",
-  "versionName": "1.0.10",
-  "versionCode": 186,
-  "previousVersionCode": 184,
+  "tag": "v1.0.11",
+  "versionName": "1.0.11",
+  "versionCode": 188,
+  "previousVersionCode": 186,
   "packageName": "tv.bang.next",
-  "sourceCommit": "2744ff42b2dfe1e1bbe8c44aa7b61cbcf7499c25",
+  "sourceCommit": "701989f7bbbc35cd985cc2bc3d7003a738628b7d",
   "sizeBytes": 1554836,
-  "sha256": "e8c7480f923c7a32eca5187d45c18045e5eb20492227fc1015802b3e50b503f6",
+  "sha256": "8a8a668e149242299a2a3672103fc87c5cba3da53a462e0fa1b8e7b60e3a0d40",
   "minSdk": 26,
-  "releaseNotes": "The clock box while watching is tidier: the date sits centred under the time, and the box is smaller and lighter so it covers less of the picture. Settings still change its position, size and time zone.",
+  "releaseNotes": "The clock in the top-right corner now sits a little lower, below where channels show their logo.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0,
-  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.10 @ 01d3ac0140de55a6494f39ff564c93833fd062d1",
-  "qualification": "CI run 186 (49454639157) on the source commit: build and unit tests green; emulator tv-smoke passed every check except the emulator-only audio-pause check that also fails on 1.0.7 (run 48788258453). Builder: original certificate 947ff52d, non-debuggable, zipalign verified."
+  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.11 @ ecb540390cff5ae4a7dbafed338a47e734e29fda",
+  "qualification": "CI run 188 (49574655077) on the source commit: build, unit tests and emulator tv-smoke all green. Builder: 111 JVM tests passed; original certificate 947ff52d, v2 signature, non-debuggable, zipalign verified."
 }
