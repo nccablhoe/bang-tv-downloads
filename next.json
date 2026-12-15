@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "releaseAvailable": true,
   "packageName": "tv.bang.next",
-  "versionCode": 184,
-  "versionName": "1.0.9",
-  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.9/BANG-TV.apk",
-  "sha256": "df45bf6f9383760f981dbe50f44b10ec78b00ff8ce4d9f5cbf1786027749ef9a",
+  "versionCode": 186,
+  "versionName": "1.0.10",
+  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.10/BANG-TV.apk",
+  "sha256": "e8c7480f923c7a32eca5187d45c18045e5eb20492227fc1015802b3e50b503f6",
   "sizeBytes": 1554836,
   "minSdk": 26,
-  "releaseNotes": "BANG TV now updates itself. New versions download in the background and install on their own (on Android 12 and newer, with no press; on older TVs, press Install once). You can turn this off in Settings, Automatic updates.",
+  "releaseNotes": "The clock box while watching is tidier: the date sits centred under the time, and the box is smaller and lighter so it covers less of the picture. Settings still change its position, size and time zone.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0
 }
