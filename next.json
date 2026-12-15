@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "releaseAvailable": true,
   "packageName": "tv.bang.next",
-  "versionCode": 186,
-  "versionName": "1.0.10",
-  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.10/BANG-TV.apk",
-  "sha256": "e8c7480f923c7a32eca5187d45c18045e5eb20492227fc1015802b3e50b503f6",
+  "versionCode": 188,
+  "versionName": "1.0.11",
+  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.11/BANG-TV.apk",
+  "sha256": "8a8a668e149242299a2a3672103fc87c5cba3da53a462e0fa1b8e7b60e3a0d40",
   "sizeBytes": 1554836,
   "minSdk": 26,
-  "releaseNotes": "The clock box while watching is tidier: the date sits centred under the time, and the box is smaller and lighter so it covers less of the picture. Settings still change its position, size and time zone.",
+  "releaseNotes": "The clock in the top-right corner now sits a little lower, below where channels show their logo.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0
 }
