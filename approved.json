@@ -1,16 +1,16 @@
 {
-  "tag": "v1.0.12",
-  "versionName": "1.0.12",
-  "versionCode": 190,
-  "previousVersionCode": 188,
+  "tag": "v1.0.13",
+  "versionName": "1.0.13",
+  "versionCode": 192,
+  "previousVersionCode": 190,
   "packageName": "tv.bang.next",
-  "sourceCommit": "1705fdd5c43bba139a264147db5906e44527ffb9",
+  "sourceCommit": "b20b7c81fb4a471e9eb0fb74c8f39d7bdc7a631a",
   "sizeBytes": 1554836,
-  "sha256": "2a18bef71aea5ce50f95961cfa3f4b1daebd66d7b789491c21815ccd3e959f9a",
+  "sha256": "f2e995e44ba96526aa5163f878f548b999f94b58843110dc938450a89a5e96e8",
   "minSdk": 26,
-  "releaseNotes": "The clock is back at the top right, with no dark box behind it by default. Settings now let you choose its box opacity, and show time only, date only, or both.",
+  "releaseNotes": "In MultiView, the channel name at the bottom of each picture now hides after 5 seconds. Press Info (or hold OK on a picture and choose Show channel info) to see it again.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0,
-  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.12 @ ed97b9af8f21def43b68059d7be782d757918b9e",
-  "qualification": "CI run 190 (49610566839) on the source commit: build and unit tests green; emulator tv-smoke passed every check except the emulator-only audio-pause check that also fails on 1.0.7 (run 48788258453). Builder: 111 JVM tests passed; original certificate 947ff52d, v2 signature, non-debuggable, zipalign verified."
+  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.13 @ c625d945de503cfcda550dd3ddf7dcf1967cdec0",
+  "qualification": "CI run 192 (50204186477) on the source commit: build and unit tests green; emulator tv-smoke passed every check, MultiView soak included, except the emulator-only audio-pause check that also fails on 1.0.7 (run 48788258453). Builder: 111 JVM tests passed; original certificate 947ff52d, v2 signature, non-debuggable, zipalign verified."
 }
