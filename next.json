@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "releaseAvailable": true,
   "packageName": "tv.bang.next",
-  "versionCode": 192,
-  "versionName": "1.0.13",
-  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.13/BANG-TV.apk",
-  "sha256": "f2e995e44ba96526aa5163f878f548b999f94b58843110dc938450a89a5e96e8",
+  "versionCode": 194,
+  "versionName": "1.0.14",
+  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.14/BANG-TV.apk",
+  "sha256": "6dde9757f2fa331f2e208dea746c912827f372c7c6bbed480d51cda76ff2ced2",
   "sizeBytes": 1554836,
   "minSdk": 26,
-  "releaseNotes": "In MultiView, the channel name at the bottom of each picture now hides after 5 seconds. Press Info (or hold OK on a picture and choose Show channel info) to see it again.",
+  "releaseNotes": "In MultiView, the sound now always comes from the picture you have highlighted. Move left or right and the sound moves with you.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0
 }
