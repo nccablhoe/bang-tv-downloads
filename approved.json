@@ -1,16 +1,16 @@
 {
-  "tag": "v1.0.13",
-  "versionName": "1.0.13",
-  "versionCode": 192,
-  "previousVersionCode": 190,
+  "tag": "v1.0.14",
+  "versionName": "1.0.14",
+  "versionCode": 194,
+  "previousVersionCode": 192,
   "packageName": "tv.bang.next",
-  "sourceCommit": "b20b7c81fb4a471e9eb0fb74c8f39d7bdc7a631a",
+  "sourceCommit": "51bd09c4efd51e181f3f61c700d124be855cec15",
   "sizeBytes": 1554836,
-  "sha256": "f2e995e44ba96526aa5163f878f548b999f94b58843110dc938450a89a5e96e8",
+  "sha256": "6dde9757f2fa331f2e208dea746c912827f372c7c6bbed480d51cda76ff2ced2",
   "minSdk": 26,
-  "releaseNotes": "In MultiView, the channel name at the bottom of each picture now hides after 5 seconds. Press Info (or hold OK on a picture and choose Show channel info) to see it again.",
+  "releaseNotes": "In MultiView, the sound now always comes from the picture you have highlighted. Move left or right and the sound moves with you.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0,
-  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.13 @ c625d945de503cfcda550dd3ddf7dcf1967cdec0",
-  "qualification": "CI run 192 (50204186477) on the source commit: build and unit tests green; emulator tv-smoke passed every check, MultiView soak included, except the emulator-only audio-pause check that also fails on 1.0.7 (run 48788258453). Builder: 111 JVM tests passed; original certificate 947ff52d, v2 signature, non-debuggable, zipalign verified."
+  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.14 @ 7e35f5304a087747d2a4c02fc5b076c193bd5118",
+  "qualification": "CI run 194 (50561934523) on the source commit: build, unit tests and emulator tv-smoke all green, including the new checks that MultiView sound follows the highlight and the 5-cycle MultiView soak. Builder: 111 JVM tests passed; original certificate 947ff52d, v2 signature, non-debuggable, zipalign verified."
 }
