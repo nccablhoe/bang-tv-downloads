@@ -1,16 +1,16 @@
 {
-  "tag": "v1.0.14",
-  "versionName": "1.0.14",
-  "versionCode": 194,
-  "previousVersionCode": 192,
+  "tag": "v1.0.17",
+  "versionName": "1.0.17",
+  "versionCode": 201,
+  "previousVersionCode": 194,
   "packageName": "tv.bang.next",
-  "sourceCommit": "51bd09c4efd51e181f3f61c700d124be855cec15",
-  "sizeBytes": 1554836,
-  "sha256": "6dde9757f2fa331f2e208dea746c912827f372c7c6bbed480d51cda76ff2ced2",
+  "sourceCommit": "97bec715c9c772e3d55f4066a7eabee56acb3a88",
+  "sizeBytes": 1563028,
+  "sha256": "a8d9f087c1876c9ff54950a88a980936a319759ff45bda1b97bf3e6ab415c8d4",
   "minSdk": 26,
-  "releaseNotes": "In MultiView, the sound now always comes from the picture you have highlighted. Move left or right and the sound moves with you.",
+  "releaseNotes": "MultiView recovers from interrupted live streams and replays. Live TV adjusts buffering as the connection changes. Settings now lets you view saved login details, including your password. Open that screen only when you have privacy.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0,
-  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.14 @ 7e35f5304a087747d2a4c02fc5b076c193bd5118",
-  "qualification": "CI run 194 (50561934523) on the source commit: build, unit tests and emulator tv-smoke all green, including the new checks that MultiView sound follows the highlight and the 5-cycle MultiView soak. Builder: 111 JVM tests passed; original certificate 947ff52d, v2 signature, non-debuggable, zipalign verified."
+  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.17 @ 6d042417cb14aeec56c8f0893ca28cfb668035ba",
+  "qualification": "Source run 201 (52874318309) built successfully. Original-key signed build 201: 124 JVM tests passed, v2/v3 signatures, alignment, non-debuggable, SHA-256 and size verified. TV smoke run 204 (52900226378) passed 315 checks with zero failures on 1b59eacac42c8c84d813c8fe64fc35def0ed37ba. Only tools/tv-smoke.sh changed from the source commit. Runs 202 and 203 failed before test navigation and capture timing corrections. Final run included two consecutive channel 4 audio checks and five MultiView cycles."
 }
