@@ -1,16 +1,16 @@
 {
-  "tag": "v1.0.17",
-  "versionName": "1.0.17",
-  "versionCode": 201,
-  "previousVersionCode": 194,
+  "tag": "v1.0.18",
+  "versionName": "1.0.18",
+  "versionCode": 205,
+  "previousVersionCode": 201,
   "packageName": "tv.bang.next",
-  "sourceCommit": "97bec715c9c772e3d55f4066a7eabee56acb3a88",
+  "sourceCommit": "fe2b893a5574cb9c458a012aa8eca4bdcacae4e3",
   "sizeBytes": 1563028,
-  "sha256": "a8d9f087c1876c9ff54950a88a980936a319759ff45bda1b97bf3e6ab415c8d4",
+  "sha256": "8a10f6ecefaeca2aaaf9b7b1344197aa53d9f587203a8924dceb15f8f974b302",
   "minSdk": 26,
-  "releaseNotes": "MultiView recovers from interrupted live streams and replays. Live TV adjusts buffering as the connection changes. Settings now lets you view saved login details, including your password. Open that screen only when you have privacy.",
+  "releaseNotes": "Hold Up or Down to scroll faster through search results on your TV or phone remote. Tap once to move one item at a time.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0,
-  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.17 @ 6d042417cb14aeec56c8f0893ca28cfb668035ba",
-  "qualification": "Source run 201 (52874318309) built successfully. Original-key signed build 201: 124 JVM tests passed, v2/v3 signatures, alignment, non-debuggable, SHA-256 and size verified. TV smoke run 204 (52900226378) passed 315 checks with zero failures on 1b59eacac42c8c84d813c8fe64fc35def0ed37ba. Only tools/tv-smoke.sh changed from the source commit. Runs 202 and 203 failed before test navigation and capture timing corrections. Final run included two consecutive channel 4 audio checks and five MultiView cycles."
+  "signedInputs": "nccablhoe/bang-tv-next release-inputs/bang-tv-1.0.18 @ 16e3fb35289577db59bc70cb4eaaee5297283a43",
+  "qualification": "Build 205 (53014271416) passed. Signed APK verification recorded 127 passing core tests, v2/v3 signatures, original certificate and alignment. Size and SHA-256 checked before staging. TV smoke 53057401520 passed search, upgrade, launch and retained playback checks but had 25 failures beginning with outdated Settings navigation (row 40 instead of 39). Source lacks the corrected test script from 1b59eacac42c8c84d813c8fe64fc35def0ed37ba. Full TV smoke remains unconfirmed."
 }
