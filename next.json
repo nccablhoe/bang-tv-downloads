@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "releaseAvailable": true,
   "packageName": "tv.bang.next",
-  "versionCode": 201,
-  "versionName": "1.0.17",
-  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.17/BANG-TV.apk",
-  "sha256": "a8d9f087c1876c9ff54950a88a980936a319759ff45bda1b97bf3e6ab415c8d4",
+  "versionCode": 205,
+  "versionName": "1.0.18",
+  "apkUrl": "https://github.com/nccablhoe/bang-tv-downloads/releases/download/v1.0.18/BANG-TV.apk",
+  "sha256": "8a10f6ecefaeca2aaaf9b7b1344197aa53d9f587203a8924dceb15f8f974b302",
   "sizeBytes": 1563028,
   "minSdk": 26,
-  "releaseNotes": "MultiView recovers from interrupted live streams and replays. Live TV adjusts buffering as the connection changes. Settings now lets you view saved login details, including your password. Open that screen only when you have privacy.",
+  "releaseNotes": "Hold Up or Down to scroll faster through search results on your TV or phone remote. Tap once to move one item at a time.",
   "mandatory": false,
   "minimumSupportedVersionCode": 0
 }
